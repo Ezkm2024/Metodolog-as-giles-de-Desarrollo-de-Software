@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/metodologias_agiles_informe.html" }
+  ]
+}
